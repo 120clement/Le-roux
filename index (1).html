@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Créer un compte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<body>
+    
+    <h1>🎉 Bienvenue au quiz d’amis 🎉</h1>
+    
+    <p>
+        Ce jeu permet à tes amis de tester à quel point ils te connaissent.
+        <br><br>
+        👉 Tu vas d’abord créer ton compte en répondant à 10 questions sur TOI.
+        <br>
+        👉 Ensuite, un lien unique sera généré que tu pourras partager.
+        <br>
+        👉 Tes amis devront répondre aux mêmes questions en pensant à TOI.
+        <br><br>
+        Chaque bonne réponse vaut <strong>10 points</strong>.
+        La note finale est sur <strong>100</strong>.
+        <br><br>
+        À la fin, ton ami pourra te laisser un message personnel 💬.
+    </p>
+    
+    <hr>
+    
+    <h2>Créer ton compte</h2>
+
+    <input id="username" placeholder="Ton nom"><br><br>
+
+    <h3>Réponds aux 10 questions</h3>
+
+    <div id="questions"></div>
+
+    <button onclick="createAccount()">Créer mon compte</button>
+
+    <p id="link"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
